@@ -10,7 +10,7 @@ Simple task manager for the helfy home assignment. React frontend, Express backe
 ## Frontend Setup
 1. cd frontend
 2. npm install
-3. npm start (runs on port 3000)
+3. npm dev (runs on port 3000)
 
 Then open http://localhost:3000. Backend has to be running or the page will show an error.
 
